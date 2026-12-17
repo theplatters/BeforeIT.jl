@@ -6,12 +6,12 @@ function setup_banks!(world::Ark.World, properties::Properties)
     # owners are attached in setup_bankers!, profits in initialize_bank_profits!
     return [
         Ark.new_entity!(
-                world, (
-                    Equity(equity_ratio / n_banks), ResidualItems(0.0), Profits(0.0),
-                    ExpectedProfits(0.0), LendingRate(policy_rate + risk_premium),
-                    Owner(Ark.zero_entity), Bank(),
-                )
-            ) for _ in 1:n_banks
+            world, (
+                Equity(equity_ratio / n_banks), ResidualItems(0.0), Profits(0.0),
+                ExpectedProfits(0.0), LendingRate(policy_rate + risk_premium),
+                Owner(Ark.zero_entity), Bank(),
+            )
+        ) for _ in 1:n_banks
     ]
 end
 

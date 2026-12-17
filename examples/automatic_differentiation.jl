@@ -12,7 +12,7 @@ start = deepcopy(model)
 v = Bit.model_to_array(start)
 re = x -> Bit.array_to_model(x, start)
 
-p, ic = Bit.get_params_and_initial_conditions(Bit.ITALY_CALIBRATION, DateTime(2010, 03, 31); scale = 1e-6)
+p, ic = Bit.get_params_and_initial_conditions(Bit.ITALY_CALIBRATION, DateTime(2010, 03, 31); scale = 1.0e-6)
 model = Bit.Model(p, ic)
 
 function step_and_reduce(v, re)

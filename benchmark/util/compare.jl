@@ -56,9 +56,9 @@ function table_to_markdown(data::Vector{CompareRow})::String
     body = join(
         [
             @sprintf(
-                    "| %-40s | %14.2f | %14.2f | %6.2f | %7d | %8d |",
-                    r.name, r.time_ns_a, r.time_ns_b, r.factor, r.allocs, r.bytes
-                )
+                "| %-40s | %14.2f | %14.2f | %6.2f | %7d | %8d |",
+                r.name, r.time_ns_a, r.time_ns_b, r.factor, r.allocs, r.bytes
+            )
                 for r in data
         ], "\n"
     )
