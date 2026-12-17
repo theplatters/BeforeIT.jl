@@ -26,7 +26,7 @@ function setup_markets!(world::Ark.World, properties::Properties)
             price_pool[i] = Vector{FloatType}(undef, producers[i]) |> MarketPricePool
             weights[i] = Vector{FloatType}(undef, producers[i]) |> MarketWeights
             weight_vector[i] = FixedSizeWeightVector(producers[i]) |> MarketWeightVector
-            active[i] = (Vector{Int}(undef, max(consumers, maximum(producers)))) |> ActiveBuyers
+            active[i] = zeros(Int, max(consumers, maximum(producers))) |> ActiveBuyers
             push!(markets, entities[i])
         end
     end

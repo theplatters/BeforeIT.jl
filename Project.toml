@@ -28,10 +28,13 @@ WeightVectors = "02edb123-fbf3-4025-abe6-bed5b7376cdf"
 
 [weakdeps]
 StatsPlots = "f3b207a7-027a-5e70-b257-86293d7955fd"
+Mooncake = "da2b9cff-9c12-43a0-ae48-6db2b0edb7d6"
+DifferentiationInterface = "a0c0ee7d-e4b9-4e03-894e-1c5f64a51d63"
 
 [extensions]
 BeforeITFormat = "Runic"
 BeforeITPlots = ["Plots", "StatsPlots"]
+BeforeITMooncake = "Mooncake"
 
 [compat]
 Aqua = "0.8"
@@ -40,12 +43,14 @@ BenchmarkTools = "1.7.0"
 CommonSolve = "0.2"
 Dates = "1"
 Debugger = "0.7.16"
+DifferentiationInterface = "0.7.22"
 Distributions = "0.25"
 Downloads = "1"
 JLD2 = "0.4, 0.5, 0.6"
 LinearAlgebra = "1"
 MAT = "0.12"
 MacroTools = "0.5"
+Mooncake = "0.5.74"
 Plots = "1"
 PrecompileTools = "1"
 Preferences = "1"
